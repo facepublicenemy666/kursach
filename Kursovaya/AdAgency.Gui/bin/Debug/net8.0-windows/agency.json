@@ -1,0 +1,94 @@
+{
+  "Billboards": [
+    {
+      "RegNumber": "Щ-001",
+      "District": "Центральный",
+      "Address": "ул. Ленина, 12",
+      "LocationDescription": "Перекрёсток с пр. Мира, напротив ТЦ, сторона А",
+      "UsableArea": 18
+    },
+    {
+      "RegNumber": "Щ-002",
+      "District": "Железнодорожный",
+      "Address": "Красный проспект, 50",
+      "LocationDescription": "Вдоль проезжей части, виден со стороны вокзала",
+      "UsableArea": 12
+    },
+    {
+      "RegNumber": "Щ-003",
+      "District": "Октябрьский",
+      "Address": "ул. Богдана Хмельницкого, 7",
+      "LocationDescription": "Развязка у съезда на мост",
+      "UsableArea": 36
+    },
+    {
+      "RegNumber": "6766",
+      "District": "горноы",
+      "Address": "шушшуа 67",
+      "LocationDescription": "вапапап",
+      "UsableArea": 67
+    }
+  ],
+  "Tenants": [
+    {
+      "Name": "Сибирский Хлеб",
+      "Status": "ООО",
+      "LegalAddress": "г. Новосибирск, ул. Кирова, 3",
+      "DirectorName": "Петров Иван Сергеевич",
+      "DirectorPhone": "+7 (383) 210-00-01",
+      "ContactPerson": "Соколова Анна Викторовна",
+      "ContactPhone": "+7 (913) 000-11-22",
+      "Bank": "ПАО Сбербанк",
+      "AccountNumber": "40702810000000000001",
+      "Inn": "5401234567"
+    },
+    {
+      "Name": "Орлов Илья Викторович",
+      "Status": "ИП",
+      "LegalAddress": "г. Новосибирск, ул. Советская, 18, кв. 4",
+      "DirectorName": "Орлов Андрей Павлович",
+      "DirectorPhone": "+7 (913) 111-22-33",
+      "ContactPerson": "Орлов Андрей Павлович",
+      "ContactPhone": "+7 (913) 111-22-33",
+      "Bank": "АО «Т-Банк»",
+      "AccountNumber": "40802810000000000002",
+      "Inn": "540123456789"
+    }
+  ],
+  "Contracts": [
+    {
+      "Number": "Д-2026/001",
+      "SignDate": "2026-09-28T00:00:00",
+      "TenantInn": "5401234567",
+      "Responsible": "Смирнова Елена Викторовна",
+      "Payment": "Ежемесячная",
+      "AdditionalTerms": "Замена баннера не чаще одного раза в месяц",
+      "Rentals": [
+        {
+          "BillboardRegNumber": "Щ-001",
+          "Start": "2026-10-01T00:00:00",
+          "End": "2026-12-31T00:00:00",
+          "RentCost": 90000,
+          "PhotoPath": "photos/001.jpg"
+        },
+        {
+          "BillboardRegNumber": "Щ-003",
+          "Start": "2026-10-15T00:00:00",
+          "End": "2027-01-14T00:00:00",
+          "RentCost": 150000,
+          "PhotoPath": ""
+        }
+      ],
+      "Works": [
+        {
+          "Description": "Печать баннера 6×3 м",
+          "Cost": 12000
+        },
+        {
+          "Description": "Монтаж и демонтаж",
+          "Cost": 6000
+        }
+      ]
+    }
+  ]
+}

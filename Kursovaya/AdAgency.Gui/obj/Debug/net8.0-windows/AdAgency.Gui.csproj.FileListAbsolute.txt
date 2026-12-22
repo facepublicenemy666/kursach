@@ -1,0 +1,17 @@
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\bin\Debug\net8.0-windows\AdAgency.exe
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\bin\Debug\net8.0-windows\AdAgency.deps.json
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\bin\Debug\net8.0-windows\AdAgency.runtimeconfig.json
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\bin\Debug\net8.0-windows\AdAgency.dll
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\bin\Debug\net8.0-windows\AdAgency.pdb
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.FieldDialog.resources
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.MainForm.resources
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.csproj.GenerateResource.cache
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.AssemblyInfoInputs.cache
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.AssemblyInfo.cs
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.csproj.CoreCompileInputs.cache
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.dll
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\refint\AdAgency.dll
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.pdb
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\AdAgency.Gui.genruntimeconfig.cache
+C:\Users\Таня\Desktop\Kursovaya\AdAgency.Gui\obj\Debug\net8.0-windows\ref\AdAgency.dll

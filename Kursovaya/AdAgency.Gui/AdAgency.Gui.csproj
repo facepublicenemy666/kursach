@@ -1,0 +1,23 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Графический интерфейс (Windows Forms). Собирается в Visual Studio 2022 / dotnet build на Windows. -->
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <RootNamespace>AdAgency.Gui</RootNamespace>
+    <AssemblyName>AdAgency</AssemblyName>
+  </PropertyGroup>
+
+  <!-- Логика, модели и хранение общие с консольной версией -->
+  <ItemGroup>
+    <Compile Include="..\AdAgency\Models.cs" Link="Logic\Models.cs" />
+    <Compile Include="..\AdAgency\Data.cs" Link="Logic\Data.cs" />
+    <Compile Include="..\AdAgency\AgencyService.cs" Link="Logic\AgencyService.cs" />
+    <Compile Include="..\AdAgency\ReportService.cs" Link="Logic\ReportService.cs" />
+    <Compile Include="..\AdAgency\PhotoStore.cs" Link="Logic\PhotoStore.cs" />
+  </ItemGroup>
+
+</Project>
